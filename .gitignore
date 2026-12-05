@@ -1,0 +1,16 @@
+# Installed dependencies
+node_modules/
+
+# Generated test coverage
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
