@@ -1,6 +1,5 @@
 # JavaScript Utility Library
-[![Coverage Status](https://coveralls.io/repos/github/Sagarkndl/exercise-viii/badge.svg)](https://coveralls.io/github/Sagarkndl/exercise-viii)
-A dependency-free JavaScript utility library.
+[![Coverage Status](https://coveralls.io/repos/github/Sagarkndl/exercise-viii/badge.svg?branch=main)](https://coveralls.io/github/Sagarkndl/exercise-viii?branch=main)
 
 All modules are written in ES Modules format and documented with JSDoc.
 
